@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Sample Title 1",
+    "text": "This is sample text for the first image. Add your content here to describe the image or provide additional information."
+  },
+  {
+    "id": 2,
+    "title": "Sample Title 2",
+    "text": "This is sample text for the second image. You can customize this text to match your content needs."
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "Books to Print"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "images": "Images",
+    "imageText": "Image & Text"
+  },
+  "home": {
+    "title": "Welcome to Books to Print",
+    "subtitle": "A modern book printing application",
+    "comingSoon": "Ready to build something amazing!"
+  },
+  "about": {
+    "title": "About",
+    "inProcess": "Template",
+    "workingTitle": "Books to Print",
+    "description": "This is a modern book printing application built with React and Vite, featuring internationalization, routing, and Tailwind CSS. Manage your book printing needs with this comprehensive platform.",
+    "whatToExpect": "Features",
+    "expectations": {
+      "mission": "React 19 with latest features",
+      "team": "Vite for fast development",
+      "values": "Tailwind CSS for styling",
+      "contact": "Internationalization support"
+    }
+  },
+  "footer": {
+    "description": "A modern book printing application with Vite, Tailwind CSS, and internationalization.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "contactDescription": "Get in touch for support and feedback.",
+    "copyright": "© 2025 Books to Print. All rights reserved."
+  },
+  "images": {
+    "title": "Print Layout",
+    "subtitle": "A4 print-ready layout with images from your prints folder",
+    "sampleDescription": "High-quality print sample",
+    "resolution": "Resolution",
+    "viewDetails": "View Details",
+    "loading": "Loading print images...",
+    "noImages": {
+      "title": "No Print Images Available",
+      "message": "Add images to src/assets/prints/ folder and import them in the Images component to see them here."
+    },
+    "cta": {
+      "title": "Ready to Print Your Book?",
+      "description": "Contact us to discuss your book printing project and get a custom quote.",
+      "button": "Get Started"
+    }
+  },
+  "language": {
+    "en": "English",
+    "he": "עברית"
+  }
+} 

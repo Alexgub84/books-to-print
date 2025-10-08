@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background: white !important;
+  }
+  
+  .a4-page {
+    width: 210mm !important;
+    height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    page-break-after: always;
+    page-break-inside: avoid;
+  }
+  
+  .a4-page:last-child {
+    page-break-after: auto;
+  }
+  
+  .a4-half {
+    height: 50% !important;
+    overflow: hidden;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    padding: 0.5rem !important;
+  }
+  
+  .print\\:hidden {
+    display: none !important;
+  }
+  
+  .a4-half > div {
+    border: 2px solid #d1d5db !important;
+    border-radius: 0.5rem !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+    aspect-ratio: 1 / 1 !important;
+    width: 45% !important;
+    height: 45% !important;
+  }
+  
+  .a4-half img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+}
+
+@media screen {
+  .a4-page {
+    width: 210mm;
+    height: 297mm;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .a4-page:hover {
+    box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.35);
+  }
+  
+  .a4-half {
+    height: 50%;
+  }
+}
+
+.pdf-export-btn {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 50;
+  transition: all 0.3s ease;
+  transform: translateY(0);
+}
+
+.pdf-export-btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pdf-export-btn {
+    transition: transform 0.2s ease-out;
+  }
+}
